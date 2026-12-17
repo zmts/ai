@@ -35,7 +35,7 @@ First, try to resolve the issue independently and continue with any work you can
 - If the user adds `--summary`, record the current state as a checkpoint: what we are doing, what we have learned, which decisions have been made, which files and commands matter, and what remains to be done. Write it so work can continue after context compaction or in a new thread. Do not modify files, run commands with side effects, or expand the scope.
 - If the user adds `--reset`, discard the current diff.
 - If the user adds `--status` (`--st` as an alias), briefly report whether work is ongoing and whether there are blockers. If work has stopped, resume the previously authorized task; if there is a blocker, identify it. A status request does not end or replace the current task.
-- If the user adds `--nocode` (`--nc?` as an alias), respond without modifying project code.
+- If the user adds `--nocode` (`--nc` as an alias), respond without modifying project code.
 - If the user adds `--??`, review the question or provided context and explain what the problem is.
 - If the user adds `--how?` (`--h?` as an alias), present a plan to solve the problem described above or fix the reported bugs.
 - If the user adds `--clarify` (`--clr` as an alias), they are clarifying or correcting the current task, without canceling or replacing it. Incorporate the clarification and continue while preserving previously agreed goals and constraints.
